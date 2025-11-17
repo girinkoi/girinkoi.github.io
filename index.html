@@ -1,1 +1,183 @@
-kurma baik
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Jadeen</title>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <div class="wrap">
+
+    <header>
+      <div class="brand">
+        <div class="logo">AA</div>
+        <div>
+          <div>Arbani A. Radjadin</div>
+          <small style="color:var(--muted)">Frontend Developer</small>
+        </div>
+      </div>
+
+      <nav>
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <!-- HERO -->
+    <section class="hero">
+      <div class="card intro">
+        <h1>
+          Hi, saya Jadeen 👋<br>
+          <small style="font-weight:600;color:var(--muted)">Saya membuat aplikasi & tampilan web yang rapi dan responsif.</small>
+        </h1>
+
+        <p class="lead">
+          Saya fokus pada frontend development, UI/UX, dan project kecil yang berdampak.
+        </p>
+
+        <div class="cta">
+          <a class="btn" href="#projects">Lihat Project</a>
+          <a class="btn ghost" href="#contact">Hubungi Saya</a>
+        </div>
+
+        <div style="margin-top:18px;display:flex;gap:12px;flex-wrap:wrap">
+          <div class="card" style="display:flex;gap:12px;align-items:center;padding:10px">
+            <div style="font-size:18px;font-weight:700">5+</div>
+            <div style="color:var(--muted)">Tahun pengalaman</div>
+          </div>
+          <div class="card" style="display:flex;gap:12px;align-items:center;padding:10px">
+            <div style="font-size:18px;font-weight:700">20+</div>
+            <div style="color:var(--muted)">Project selesai</div>
+          </div>
+        </div>
+      </div>
+
+      <aside class="card photo">
+        <div class="avatar">AA</div>
+        <div>
+          <strong>Arbani Akhyar Radjadin</strong>
+          <div><small class="muted">Lampung, Indonesia • 17 tahun</small></div>
+        </div>
+        <small style="color:var(--muted)">Frontend • Flutter • HTML/CSS</small>
+      </aside>
+    </section>
+
+    <!-- ABOUT + QUICK CONTACT -->
+    <section class="grid-2">
+      <div class="card about" id="about">
+        <h3>Tentang Saya</h3>
+        <p>
+          Saya murid SMK yang menyukai pembuatan aplikasi dan desain antarmuka.
+        </p>
+
+        <h4>Ringkasan</h4>
+        <ul style="color:var(--muted)">
+          <li>Menguasai HTML, CSS, dasar JavaScript</li>
+          <li>Berpengalaman membuat proyek sekolah dan tugas</li>
+          <li>Mampu bekerja dengan Flutter & GetX</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h4>Kontak</h4>
+        <p style="color:var(--muted)">Silakan kirim pesan.</p>
+
+        <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:10px">
+          <a class="btn" href="#contact">Kirim Pesan</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section class="card" id="projects">
+      <h3>Project</h3>
+
+      <div class="projects" style="margin-top:12px">
+
+        <article class="project">
+          <h4>App Kalkulator Bangun</h4>
+          <p style="color:var(--muted);margin:0">
+            Aplikasi Flutter untuk menghitung luas bangun datar & ruang.
+          </p>
+          <div class="tags">
+            <span class="tag">Flutter</span>
+            <span class="tag">Riverpod</span>
+            <span class="tag">GetX</span>
+          </div>
+        </article>
+
+        <article class="project">
+          <h4>Website Portofolio</h4>
+          <p style="color:var(--muted);margin:0">
+            Template portofolio (HTML & CSS) yang responsif dan modern.
+          </p>
+          <div class="tags">
+            <span class="tag">HTML</span>
+            <span class="tag">CSS</span>
+            <span class="tag">Responsive</span>
+          </div>
+        </article>
+
+        <article class="project">
+          <h4>Game Connect Four</h4>
+          <p style="color:var(--muted);margin:0">
+            Game papan bertema budaya Indonesia.
+          </p>
+          <div class="tags">
+            <span class="tag">Design</span>
+            <span class="tag">DIY</span>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- SKILLS + CONTACT -->
+    <section class="grid-2" style="margin-top:18px">
+
+      <div class="card" id="skills">
+        <h3>Skills</h3>
+        <div class="skills" style="margin-top:8px">
+          <span class="skill">HTML</span>
+          <span class="skill">CSS</span>
+          <span class="skill">Responsive Design</span>
+          <span class="skill">Flutter</span>
+          <span class="skill">GetX</span>
+          <span class="skill">Riverpod</span>
+        </div>
+      </div>
+
+      <div class="card" id="contact">
+        <h3>Contact</h3>
+
+        <form action="#" onsubmit="event.preventDefault();alert('Pesan terkirim!');">
+          <input type="text" placeholder="Nama" required>
+          <input type="email" placeholder="Email" required>
+          <textarea placeholder="Pesan" required></textarea>
+
+          <div style="display:flex;gap:10px">
+            <button class="btn" type="submit">Kirim</button>
+            <a class="btn ghost" href="mailto:email@contoh.com">Email Langsung</a>
+          </div>
+        </form>
+      </div>
+
+    </section>
+
+    <footer>
+      © <span id="year"></span> Arbani Akhyar Radjadin — Dibuat dengan ❤️
+    </footer>
+
+  </div>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+
+</body>
+</html>
